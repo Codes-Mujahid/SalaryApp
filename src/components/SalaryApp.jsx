@@ -54,8 +54,16 @@ const SalaryApp = () => {
         </form>
 
         {/* searchbox */}
-        <div className='py-4'>
+        <div className='py-4 flex gap-4'>
           <input className='border px-4' type="text" placeholder='Search database' value={search} onChange={(e)=>setSearch(e.target.value)} />
+          <select onChange={(e)=>setSearch(e.target.value)} className='border px-4' name="" id="">
+            <option value="">All</option>
+            <option value="student">Student</option>
+            <option value="doctor">Doctor</option>
+            <option value="developer">Developer</option>
+            <option value="engineer">Engineer</option>
+            <option value="farmer">Farmer</option>
+          </select>
         </div>
 
         {/* rendering data */}
